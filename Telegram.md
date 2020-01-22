@@ -1,0 +1,1 @@
+conversas rápidas, histórico de conversas e links
